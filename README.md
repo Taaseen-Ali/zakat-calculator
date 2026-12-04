@@ -34,7 +34,7 @@ The app is configured for GitHub Pages. After pushing to `main`:
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**
 3. The workflow will build and deploy on each push to `main`
 
-Live site: **https://taaseen-ali.github.io/zakat-calculator/**
+Live site: **https://fikr.us/zakat-calculator/** (served from GitHub Pages through FIKR's Cloudflare Worker; the build uses a relative base so it works at any path)
 
 ## Tech
 
