@@ -10,18 +10,18 @@ const FIKR_LOGO = 'https://fikr.us/wp-content/uploads/2025/01/Foundation-for-Inq
 const TOP_BAR_STUDY = [
   { label: 'Islamic Sciences', href: 'https://fikr.us/isp/' },
   { label: 'ʿĀlimiyyah', href: 'https://fikr.us/alimiyyah/' },
-  { label: 'Postgraduate', href: '#' },
+  { label: 'Postgraduate', href: 'https://fikr.us/kalam/' },
 ]
 
 const FIKR_NAV = [
   { label: 'Home', href: 'https://fikr.us' },
-  { label: 'About', href: 'https://fikr.us/about-2/' },
+  { label: 'About', href: 'https://fikr.us/about/' },
   { label: 'Study', href: 'https://fikr.us/all-programs/' },
   { label: 'People', href: 'https://fikr.us/faculty/' },
-  { label: 'Research', href: 'https://fikr.us/research/' },
+  { label: 'Research', href: 'https://fikr.us/lataif/' },
   { label: 'Contact', href: 'https://fikr.us/contact/' },
   { label: 'Support Us', href: 'https://fikr.us/support-us/' },
-  { label: 'Zakat Calculator', href: '#', isCurrent: true },
+  { label: 'Zakat Calculator', href: 'https://fikr.us/zakat-calculator/', isCurrent: true },
 ]
 
 export function FikrSiteHeader() {
