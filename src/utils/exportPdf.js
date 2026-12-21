@@ -210,7 +210,7 @@ export function exportZakatReport(result, options = {}) {
   y += 8
   doc.setFontSize(8)
   doc.setTextColor(128, 128, 128)
-  doc.text('Calculations follow the Hanafi school of thought. This calculator is a guide only. Consult a qualified scholar for your specific situation.', margin, y, { maxWidth: pageW - 2 * margin })
+  doc.text('This calculator is a guide only. Consult a qualified scholar for your specific situation.', margin, y, { maxWidth: pageW - 2 * margin })
   y += 10
   doc.text('Zakat guide by Foundation for Inquiry, Knowledge and Revival', margin, y)
 
