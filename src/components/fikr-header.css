@@ -1,0 +1,117 @@
+/* FIKR site header: a copy of the fikr.us (WordPress / Elementor) header.
+   Measurements and colours are taken from the live site at its three breakpoints:
+   desktop (1025px and up), tablet (768–1024px) and mobile (767px and down).
+   The only change is the main bar's background, which on fikr.us is transparent over a hero image. */
+.fk-header{position:relative;z-index:20;color:#0e361c;font:300 16px/24px "DM Sans",sans-serif;-webkit-font-smoothing:antialiased;text-align:left}
+.fk-header *,.fk-header *::before,.fk-header *::after{box-sizing:border-box}
+.fk-header ul{list-style:none;margin:0;padding:0}
+.fk-header a{color:inherit;text-decoration:none;box-shadow:none}
+.fk-header button{font:inherit;margin:0;border:0;border-radius:0;background:none;color:inherit;cursor:pointer;min-height:0;min-width:0}
+.fk-header svg{display:block}
+.fk-row{display:flex;width:100%;margin:0 auto;position:relative}
+
+/* Fixed at the top of the window; the component slides the contact bar away as the page scrolls, as on fikr.us */
+.fk-header.fk-fixed{position:fixed;top:0;left:0;right:0;z-index:101;will-change:transform}
+
+/* Contact bar */
+.fk-top{position:relative;z-index:5;background:#042514}
+.fk-top-l,.fk-top-r{display:flex;align-items:center;width:50%;padding:12px 30px}
+.fk-list{display:flex;flex-wrap:wrap;align-items:center;margin:0 -8px!important;width:calc(100% + 16px)}
+.fk-list>li{position:relative;display:flex;align-items:center;margin:0 8px}
+.fk-list>li:not(:last-child)::after{content:"";position:relative;left:8px;width:auto;border-left:16px solid #7c9060}
+.fk-contact>li{height:24px}
+.fk-contact>li:not(:last-child)::after{height:1%}
+.fk-contact a,.fk-contact span{display:block;color:#fff;font-size:13px;line-height:24px}
+.fk-quick{justify-content:flex-end}
+.fk-quick>li:not(:last-child)::after{height:2px;border-left-width:2px}
+.fk-quick a{display:block;color:#dedede;font:400 11px/16.5px "Cormorant Garamond",sans-serif;letter-spacing:1px;text-transform:uppercase;transition:color .3s}
+.fk-quick a:hover{color:#075428}
+
+/* Main bar */
+.fk-main{position:relative;z-index:10;background:#075428}
+.fk-col1,.fk-col2{display:flex;flex-wrap:wrap;align-items:center;align-content:center;padding:30px}
+.fk-col1{width:93.791%}
+.fk-col2{width:6.132%;justify-content:flex-end}
+.fk-logo{display:block;width:auto;margin:-4px 48px 0 0;line-height:0}
+.fk-logo img{display:block;width:260px;max-width:100%;height:auto;border:0}
+.fk-search{width:auto;text-align:center}
+.fk-header .fk-search-toggle{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;padding:0;color:#fff;background:transparent;vertical-align:middle}
+.fk-search-toggle svg{width:13.2px;height:13.2px;fill:currentColor}
+.fk-navw{width:auto;margin:0 24px}
+
+/* Desktop menu */
+.fk-nav>ul{display:flex;flex-wrap:wrap;justify-content:flex-start}
+.fk-nav>ul>li{position:relative;display:flex}
+.fk-nav>ul>li>a{position:relative;display:flex;align-items:center;margin:0 12.5px;padding:4px 0;color:#ededed;fill:#ededed;font:600 15px/20px "Cormorant Garamond",sans-serif;letter-spacing:3px;text-transform:uppercase;white-space:nowrap;cursor:pointer;transition:color .3s}
+.fk-nav>ul>li:first-child>a{margin-left:0}
+.fk-nav>ul>li:last-child>a{margin-right:0}
+.fk-nav>ul>li>a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:#fff;opacity:0;transition:opacity .3s cubic-bezier(.58,.3,.005,1)}
+.fk-nav>ul>li>a:hover,.fk-nav>ul>li>a:focus-visible,.fk-nav>ul>li>a.fk-active,.fk-nav>ul>li:hover>a,.fk-nav>ul>li:focus-within>a{color:#fff;fill:#fff}
+.fk-nav>ul>li>a:hover::after,.fk-nav>ul>li>a:focus-visible::after,.fk-nav>ul>li>a.fk-active::after,.fk-nav>ul>li:hover>a::after,.fk-nav>ul>li:focus-within>a::after{opacity:1}
+.fk-arrow{display:flex;align-items:center;margin:-10px 0;padding:10px 0 10px 10px;line-height:15px}
+.fk-arrow svg{width:11px;height:11px;fill:currentColor}
+.fk-nav ul ul{position:absolute;top:100%;left:12.5px;z-index:3;display:none;width:auto;min-width:130px;max-width:1000px;background:#fff;border:solid #fff;border-width:16px 24px 16px 8px;border-radius:0 0 4px 4px;box-shadow:0 0 48px -12px rgba(0,0,0,.1);font-size:13px}
+.fk-nav>ul>li:hover>ul,.fk-nav>ul>li:focus-within>ul{display:block}
+.fk-sub a,.fk-nav ul ul a{display:flex;align-items:center;padding:10px 20px;border-left:8px solid transparent;color:#33373d;font:600 15px/20px "Cormorant Garamond",sans-serif;letter-spacing:1.5px;text-transform:capitalize;white-space:nowrap;transition:color .3s}
+.fk-nav ul ul li:last-child a{border-radius:0 0 4px 4px}
+.fk-nav ul ul a:hover,.fk-nav ul ul a:focus-visible,.fk-nav ul ul a.fk-active{color:#075428;background:transparent}
+
+/* Menu button and drop-down (tablet and mobile) */
+.fk-toggle{display:none;align-items:center;justify-content:center;width:33px;height:33px;margin:0 auto!important;padding:5.5px!important;background:#fff!important;color:#042514!important;border-radius:3px!important}
+.fk-toggle svg{width:22px;height:22px;fill:#042514}
+.fk-toggle .fk-close,.fk-toggle[aria-expanded=true] .fk-bars{display:none}
+.fk-toggle[aria-expanded=true] .fk-close{display:block}
+.fk-drop{display:none}
+.fk-drop ul{display:block}
+.fk-drop a{display:flex;align-items:center;padding:10px 31px;color:#33373d;font:600 15px/20px "Cormorant Garamond",sans-serif;letter-spacing:1.5px;text-transform:capitalize;cursor:pointer;transition:color .3s}
+.fk-drop a:hover,.fk-drop a:focus-visible,.fk-drop a.fk-active,.fk-drop li.fk-open>a{color:#075428;background:transparent}
+.fk-drop ul ul{display:none;background:#fff;border:solid #fff;border-width:16px 24px 16px 8px;border-radius:0 0 4px 4px}
+.fk-drop li.fk-open>ul{display:block}
+.fk-drop ul ul a{border-left:8px solid transparent}
+.fk-drop>ul>li:last-child>a{border-radius:0 0 4px 4px}
+
+/* The 3 × 3 dot ornament */
+.fk-dot{width:auto}
+.fk-dot>div{height:35px;margin:0 -10px -8px;text-align:center;line-height:24px}
+.fk-dot svg{width:29px;height:29px;fill:#fff}
+
+/* Full-screen search, as Elementor's full-screen search skin */
+.fk-search-form{position:fixed;inset:0;z-index:9998;display:none;align-items:center;padding:0 15%;background:rgba(0,0,0,.8)}
+.fk-search-form.fk-open{display:flex}
+.fk-search-form input{width:100%;padding:0 0 .3em;border:0;border-bottom:1px solid rgba(255,255,255,.5);border-radius:0;background:transparent;color:#fff;font:300 50px/1.5 "DM Sans",sans-serif;text-align:center;outline:0;-webkit-appearance:none;appearance:none}
+.fk-search-form input::placeholder{color:rgba(255,255,255,.5)}
+.fk-search-form input:focus{border-bottom-color:#fff}
+.fk-header .fk-search-close{position:absolute;top:20px;right:20px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:#fff;opacity:.5}
+.fk-header .fk-search-close:hover{opacity:1}
+.fk-search-close svg{width:28px;height:28px;fill:currentColor}
+
+@media (min-width:1025px){
+ .fk-top{height:48px;overflow:hidden}
+}
+@media (max-width:1024px){
+ .fk-col1{width:89%;padding:16px 0 16px 30px}
+ .fk-col2{width:11%;padding:0 30px 0 16px}
+ .fk-logo{width:80%;max-width:80%;margin:0}
+ .fk-logo img{width:158px}
+ .fk-search{width:10%;max-width:10%}
+ .fk-navw{width:10%;max-width:10%;margin:0}
+ .fk-col1,.fk-row,.fk-navw{position:static}
+ .fk-nav{display:none}
+ .fk-toggle{display:flex}
+ .fk-drop{display:block;position:absolute;left:0;right:0;top:calc(100% - 12px);z-index:3;overflow:hidden auto;max-height:0;transform:scaleY(0);transform-origin:top;transition:max-height .3s,transform .3s;background:#fff;border:solid #fff;border-width:16px 24px 16px 8px;border-radius:0 0 4px 4px;box-shadow:0 0 48px -12px rgba(0,0,0,.1)}
+ .fk-drop.fk-open{max-height:calc(100dvh - 120px);transform:scaleY(1)}
+ .fk-drop:not(.fk-open){visibility:hidden;transition:max-height .3s,transform .3s,visibility 0s .3s}
+}
+@media (min-width:768px) and (max-width:1024px){
+ .fk-top-l{width:65%}
+ .fk-top-r{width:35%}
+}
+@media (max-width:767px){
+ .fk-top{display:none}
+ .fk-row{flex-wrap:wrap}
+ .fk-col1{width:100%;padding:16px 30px;justify-content:space-between}
+ .fk-col2{display:none}
+ .fk-logo{width:70%;max-width:70%}
+ .fk-navw{padding:0}
+ .fk-toggle{margin:0!important}
+}
