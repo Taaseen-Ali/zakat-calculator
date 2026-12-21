@@ -1,5 +1,5 @@
 :root {
-  --fikr-header-height: 150px;
+  --fikr-header-height: 207px;
   /* FIKR palette: #0E361C is header green from fikr.us */
   --fikr-deep: #081c10;
   --fikr-forest: #0E361C;
@@ -94,13 +94,13 @@ input[type="number"]::-webkit-inner-spin-button {
 
 @media (max-width: 1024px) {
   :root {
-    --fikr-header-height: 117px;
+    --fikr-header-height: 135px;
   }
 }
 
 @media (max-width: 767px) {
   :root {
-    --fikr-header-height: 64px;
+    --fikr-header-height: 78px;
   }
 }
 
