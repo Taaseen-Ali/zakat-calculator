@@ -21,7 +21,6 @@ const MENU = [
   { label: 'Home', href: 'https://fikr.us/' },
   { label: 'About', href: 'https://fikr.us/about/', sub: [
     ['Who We Are', 'https://fikr.us/about/'],
-    ['Student Testimonials', 'https://fikr.us/testimonials/'],
     ['Our Work With Reverts', 'https://fikr.us/reverts-initiative/'],
   ] },
   { label: 'Study', href: 'https://fikr.us/all-programs/', sub: [
@@ -31,14 +30,25 @@ const MENU = [
     ['ʿĀlimiyyah Program', 'https://fikr.us/alimiyyah/'],
     ['Post-Graduate Specialization', 'https://fikr.us/kalam/'],
   ] },
-  { label: 'People', href: 'https://fikr.us/faculty/', sub: [['Our Faculty', 'https://fikr.us/faculty/']] },
-  { label: 'Projects', href: null, sub: [
-    ['Laṭāʾif', 'https://fikr.us/lataif/'],
+  { label: 'People', href: 'https://fikr.us/faculty/', sub: [
+    ['Our Faculty', 'https://fikr.us/faculty/'],
+    ['Students', 'https://fikr.us/testimonials/'],
+  ] },
+  { label: 'Projects', href: 'https://fikr.us/projects/', sub: [
+    ['All Projects', 'https://fikr.us/projects/'],
+    ['The Qurʾān Project', 'https://fikr.us/quran-project/'],
     ['The Certainty Project', 'https://fikr.us/helpline/'],
     ['Zakāt Calculator', 'https://fikr.us/zakat-calculator/'],
+    ['Laṭāʾif', 'https://fikr.us/lataif/'],
     ['Qaṣaṣ al-Nabiyyīn', 'https://fikr.us/qasas/'],
   ] },
-  { label: 'Articles', href: 'https://fikr.us/articles/' },
+  { label: 'Articles', href: 'https://fikr.us/articles/', sub: [
+    ['All Articles', 'https://fikr.us/articles/'],
+    ['Islamic Education', 'https://fikr.us/category/islamic-education/'],
+    ['Arabic & Classical Texts', 'https://fikr.us/category/arabic-classical-texts/'],
+    ['Ḥadīth', 'https://fikr.us/category/hadith/'],
+    ['Philosophy & Ethics', 'https://fikr.us/category/philosophy-ethics/'],
+  ] },
   { label: 'Contact', href: 'https://fikr.us/contact/' },
   { label: 'Support Us', href: 'https://fikr.us/support-us/' },
 ]
