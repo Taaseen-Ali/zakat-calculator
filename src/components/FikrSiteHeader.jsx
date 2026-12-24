@@ -21,6 +21,8 @@ const MENU = [
   { label: 'Home', href: 'https://fikr.us/' },
   { label: 'About', href: 'https://fikr.us/about/', sub: [
     ['Who We Are', 'https://fikr.us/about/'],
+    ['Our Faculty', 'https://fikr.us/faculty/'],
+    ['Our Students', 'https://fikr.us/testimonials/'],
     ['Our Work With Reverts', 'https://fikr.us/reverts-initiative/'],
   ] },
   { label: 'Study', href: 'https://fikr.us/all-programs/', sub: [
@@ -29,11 +31,9 @@ const MENU = [
     ['Dual-Track Arabic Program', 'https://fikr.us/arabic-program/'],
     ['ʿĀlimiyyah Program', 'https://fikr.us/alimiyyah/'],
     ['Post-Graduate Specialization', 'https://fikr.us/kalam/'],
+    ['Course Catalog', 'https://fikr.us/course-catalog/', 'fk-catalog'],
   ] },
-  { label: 'People', href: 'https://fikr.us/faculty/', sub: [
-    ['Our Faculty', 'https://fikr.us/faculty/'],
-    ['Students', 'https://fikr.us/testimonials/'],
-  ] },
+  { label: 'Courses', href: 'https://fikr.us/course-catalog/' },
   { label: 'Projects', href: 'https://fikr.us/projects/', sub: [
     ['All Projects', 'https://fikr.us/projects/'],
     ['The Qurʾān Project', 'https://fikr.us/quran-project/'],
@@ -50,7 +50,7 @@ const MENU = [
     ['Philosophy & Ethics', 'https://fikr.us/category/philosophy-ethics/'],
   ] },
   { label: 'Contact', href: 'https://fikr.us/contact/' },
-  { label: 'Support Us', href: 'https://fikr.us/support-us/' },
+  { label: 'Support Us', href: 'https://fikr.us/support-us/', className: 'fk-support' },
 ]
 
 const CHEV = 'M207.029 381.476L12.686 187.132c-9.373-9.373-9.373-24.569 0-33.941l22.667-22.667c9.357-9.357 24.522-9.375 33.901-.04L224 284.505l154.745-154.021c9.379-9.335 24.544-9.317 33.901.04l22.667 22.667c9.373 9.373 9.373 24.569 0 33.941L240.971 381.476c-9.373 9.372-24.569 9.372-33.942 0z'
@@ -71,8 +71,8 @@ const Arrow = () => <span className="fk-arrow"><Icon d={CHEV} box="0 0 448 512" 
 function SubLinks({ items }) {
   return (
     <ul>
-      {items.map(([label, href]) => (
-        <li key={label}>
+      {items.map(([label, href, className]) => (
+        <li key={label} className={className}>
           <a href={href} className={href === CURRENT ? 'fk-active' : undefined} aria-current={href === CURRENT ? 'page' : undefined}>{label}</a>
         </li>
       ))}
@@ -172,7 +172,7 @@ export function FikrSiteHeader() {
             <nav className="fk-nav" aria-label="Menu">
               <ul>
                 {MENU.map((item) => (
-                  <li key={item.label}>
+                  <li key={item.label} className={item.className}>
                     <a href={item.href || undefined} tabIndex={item.href ? undefined : 0} role={item.href ? undefined : 'button'} aria-haspopup={item.sub ? 'true' : undefined}
                       onClick={item.href ? undefined : (e) => { e.preventDefault(); e.currentTarget.focus() }}>
                       {item.label}{item.sub && <Arrow />}
@@ -189,7 +189,7 @@ export function FikrSiteHeader() {
             <nav className={`fk-drop${menuOpen ? ' fk-open' : ''}`} id="fk-drop" aria-label="Menu" aria-hidden={!menuOpen}>
               <ul>
                 {MENU.map((item) => (
-                  <li key={item.label} className={openSub === item.label ? 'fk-open' : undefined}>
+                  <li key={item.label} className={openSub === item.label ? 'fk-open' : item.className}>
                     <a href={item.href || undefined} tabIndex={item.href ? undefined : 0} role={item.href ? undefined : 'button'}
                       aria-haspopup={item.sub ? 'true' : undefined} aria-expanded={item.sub ? openSub === item.label : undefined}
                       onClick={item.sub ? (e) => onDropParent(e, item) : undefined}>
