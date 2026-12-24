@@ -115,3 +115,14 @@
  .fk-navw{padding:0}
  .fk-toggle{margin:0!important}
 }
+
+/* Course Catalog and Support Us stand out, as on fikr.us */
+.fk-nav ul ul .fk-catalog>a,.fk-drop ul ul .fk-catalog>a{margin:8px 12px 4px 20px;padding:12px 18px;border:0;border-radius:3px;background:#043c1c;color:#fff;transition:background-color .25s}
+.fk-nav ul ul .fk-catalog>a:hover,.fk-nav ul ul .fk-catalog>a:focus-visible,.fk-drop ul ul .fk-catalog>a:hover,.fk-drop ul ul .fk-catalog>a:focus-visible{background:#075428;color:#fff}
+.fk-nav>ul>li.fk-support>a{padding:6px 14px;border:1px solid #d4af37;border-radius:3px;background:#98700a;color:#fff;transition:background-color .25s}
+.fk-nav>ul>li.fk-support>a::after{display:none}
+.fk-drop>ul>li.fk-support>a{margin:8px 24px 4px;padding:12px 18px;border:1px solid #d4af37;border-radius:3px;background:#98700a;color:#fff}
+.fk-nav>ul>li.fk-support>a:hover,.fk-nav>ul>li.fk-support>a:focus-visible,.fk-drop>ul>li.fk-support>a:hover,.fk-drop>ul>li.fk-support>a:focus-visible{background:#7f5d06;color:#fff}
+/* Keeps the menu on one row on small laptops, as on fikr.us */
+@media (min-width:1025px) and (max-width:1160px){.fk-nav>ul>li>a{letter-spacing:1.5px}}
+@media (min-width:1025px) and (max-width:1060px){.fk-nav>ul>li>a{letter-spacing:.8px}}
